@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Imersão IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a id="theme-toggle" href="#" aria-label="Alternar modo escuro/claro">
+            <span id="theme-icon">🌙</span>
+        </a>
+    </header>
+    <main>
+        <h1>Quem está assistindo?</h1>
+        <section class="profiles" aria-label="Seleção de perfis">
+            <ul class="profiles__list">
+                <li class="item-perfil">
+                    <a class="perfil" href="./catalogo/catalogo.html" aria-label="Selecionar Perfil 1" data-name="Tiago" data-img="/assets/perfil-1.png">
+                        <figure>
+                            <img src="/assets/perfil-1.png" alt="Moço de cabelo preto olhando fixamente para o horizonte." width="100" height="100">
+                            <figcaption>Tiago</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <li class="item-perfil">
+                    <a class="perfil" href="./catalogo/catalogo.html" aria-label="Selecionar Perfil 2" data-name="Marina" data-img="/assets/perfil-2.png">
+                        <figure>
+                            <img src="/assets/perfil-2.png" alt="Moça de cabelos pretos e jaqueta verde olhando para câmera." width="100" height="100">
+                            <figcaption>Marina</figcaption>
+                        </figure>
+                    </a>
+                </li>
+                <li class="item-perfil">
+                    <a class="perfil" href="./catalogo/catalogo.html" aria-label="Selecionar Perfil 3" data-name="Henrique" data-img="/assets/perfil-3.png">
+                        <figure>
+                            <img src="/assets/perfil-3.png" alt="Xícara de café sobre uma mesa." width="100" height="100">
+                            <figcaption>Henrique</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            </ul>
+        </section>
+        <a class="manage-profiles" href="#">Gerenciar Perfis</a>
+    </main>
+    <script src="./js/script.js"></script>
+    <script src="./js/darkModeToggle.js"></script>
+</body>
+</html>
